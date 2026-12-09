@@ -23,7 +23,7 @@ body {
 .login-container {
   display: flex;
   flex-direction: column;
-  background-color: gray;
+  background-color: #1e2b4d;
   height: 250px;
   width: 350px;
   padding: 20px;
