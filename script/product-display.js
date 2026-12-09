@@ -10,7 +10,7 @@ items.forEach((item) => {
         </div>
         <div class="product-middle">
           <div class="image-container">
-            <img class="image" src="Image/enjera.webp" />
+            <img class="image" src="${item.image} " />
           </div>
           <div class="product-detail">
             <div class="product-description">${item.name}</div>

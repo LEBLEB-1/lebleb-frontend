@@ -1,0 +1,28 @@
+body {
+  margin: 0;
+  padding-bottom: 3000px;
+}
+* {
+  box-sizing: border-box;
+}
+.header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  background-color: rgb(179, 179, 179);
+  padding: 10px;
+  position: fixed;
+  left: 0;
+  right: 0;
+  height: 50px;
+}
+.lebleb-logo {
+  width: 100px;
+}
+.checkout-text {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 30px;
+}

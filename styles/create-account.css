@@ -24,6 +24,7 @@ body {
   gap: 20px;
   box-shadow: 1px 1px 30px black;
   padding: 50px;
+  border-radius: 5px;
 }
 .input-container {
   flex-grow: 1;

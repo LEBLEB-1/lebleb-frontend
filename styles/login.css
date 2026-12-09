@@ -49,6 +49,7 @@ body {
   border: none;
   border-radius: 2px;
   border-bottom: 1px solid #2ecc71;
+  font-weight: bold;
 }
 .input:focus {
   outline: none;
