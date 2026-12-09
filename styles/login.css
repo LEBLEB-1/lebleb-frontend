@@ -1,0 +1,90 @@
+body {
+  font-family: arial;
+  background-color: #e8f5e3;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+}
+.lebleb-logo {
+  width: 150px;
+  margin-top: 20px;
+}
+.login-container {
+  display: flex;
+  flex-direction: column;
+  background-color: gray;
+  height: 250px;
+  width: 350px;
+  padding: 20px;
+  align-items: center;
+  border-radius: 5px;
+  box-shadow: 10px 15px 25px rgb(94, 93, 93);
+  margin-top: auto;
+  margin-bottom: auto;
+}
+.login-input-container {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+}
+.input {
+  height: 30px;
+  width: 300px;
+  padding-left: 10px;
+  background-color: bisque;
+  border: none;
+  border-radius: 2px;
+  border-bottom: 1px solid #2ecc71;
+}
+.input:focus {
+  outline: none;
+  box-shadow: 1px 1px 8px #2ecc71;
+}
+
+.login-button {
+  background-color: #2ecc71;
+  width: 60px;
+  height: 30px;
+  border: none;
+  cursor: pointer;
+  border-radius: 3px;
+}
+.login-button:hover {
+  opacity: 0.8;
+}
+.login-button:active {
+  opacity: 1;
+}
+.create-and-forget-container {
+  display: flex;
+  justify-content: space-around;
+  height: 20px;
+  width: 300px;
+}
+.create-account,
+.forget-password {
+  color: rgb(255, 221, 0);
+  cursor: pointer;
+}
+.create-account:hover,
+.forget-password:hover {
+  opacity: 0.8;
+}
+.create-account:active,
+.forget-password:active {
+  opacity: 1;
+}

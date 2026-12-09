@@ -1,0 +1,68 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  display: flex;
+  min-height: 100vh;
+  margin: 0;
+  justify-content: center;
+  align-items: center;
+}
+.create-account-text {
+  margin-bottom: 30px;
+  font-size: 30px;
+  color: rgb(255, 221, 0);
+}
+.create-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 450px;
+  width: 400px;
+  background-color: rgb(164, 164, 164);
+  gap: 20px;
+  box-shadow: 1px 1px 30px black;
+  padding: 50px;
+}
+.input-container {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 10px;
+}
+.name {
+  height: 30px;
+  padding-left: 10px;
+  width: 100%;
+  background-color: bisque;
+  border: none;
+  border-radius: 3px;
+  font-weight: bold;
+}
+.name:focus {
+  outline: none;
+  box-shadow: 1px 1px 10px rgb(255, 221, 0);
+}
+.middle-input {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+.create-button {
+  background-color: rgb(23, 128, 0);
+  border: none;
+  height: 40px;
+  width: 100px;
+  color: white;
+  border-radius: 3px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+.create-button:hover {
+  background-color: rgb(34, 148, 9);
+}
+.create-button:active {
+  background-color: rgb(31, 132, 8);
+}
