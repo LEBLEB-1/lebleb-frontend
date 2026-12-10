@@ -2,13 +2,30 @@
 <html>
   <head>
     <title>Checkout</title>
-    <link rel="stylesheet" href="styles/checkout-header.css" />
+    <link rel="stylesheet" href="styles/checkout.css" />
   </head>
   <body>
     <div class="header">
       <img class="lebleb-logo" src="icons/lebleb-logo.svg" />
       <div class="checkout-text">Checkout</div>
     </div>
-    <script></script>
+
+    <div class="checkout-body">
+      <div class="checkout-review">
+        <div class="checkout-review-detail">
+          <div>Total Item</div>
+          <div>7</div>
+          <div>Total Befor Tax</div>
+          <div>5500ETB</div>
+          <div>Tax 10%</div>
+          <div>550ETB</div>
+          <div>Total</div>
+          <div>6050ETB</div>
+        </div>
+        <button class="pay-button">Pay</button>
+      </div>
+      <div class="checkout-grid js-checkout-grid"></div>
+    </div>
+    <script type="module" src="script/checkout.js"></script>
   </body>
 </html>

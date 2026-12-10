@@ -60,3 +60,26 @@ export const items = [
     distance: 5,
   },
 ];
+
+export let chart = [
+  {
+    id: 1,
+    name: "Pure Teff White Enjera",
+    price: 35,
+    category: "food",
+    image: "Image/enjera.webp",
+    remaining: 57,
+    remainintTime: "3d 4hr",
+    distance: 5,
+  },
+  {
+    id: 2,
+    name: "NIKE Jordan shoes",
+    price: 3500,
+    category: "cloth",
+    image: "Image/shoes.avif",
+    remaining: 15,
+    remainintTime: "1d 23hr",
+    distance: 3,
+  },
+];
