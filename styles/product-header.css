@@ -29,6 +29,9 @@ body {
   width: 130px;
   cursor: pointer;
 }
+.lebleb-logo:after {
+  background-color: #8b1426;
+}
 .middle-header {
   display: flex;
   align-items: center;

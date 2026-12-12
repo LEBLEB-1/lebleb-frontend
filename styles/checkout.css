@@ -71,6 +71,14 @@ body {
   cursor: pointer;
   background-color: #2ecc71;
 }
+.pay-button:hover {
+  background-color: #29bb66;
+}
+.pay-button:active {
+  background-color: #2ecc71;
+  padding-top: 2px;
+  padding-left: 5px;
+}
 .checkout-grid {
   display: grid;
   grid-template-columns: 1fr;
@@ -118,9 +126,23 @@ body {
   color: #ff5a1f;
   cursor: pointer;
 }
-.item-quantity {
+.update {
+  color: #2ecc71;
+}
+.update:active,
+.delete:active {
+  padding-top: 1px;
+}
+.item-quantityc,
+.item-price {
   color: #171818;
+}
+.item-price {
   margin-top: 20px;
+}
+.item-value {
+  display: grid;
+  grid-template-columns: 100px auto;
 }
 .update-delete-container {
   display: flex;
