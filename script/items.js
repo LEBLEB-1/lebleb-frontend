@@ -6,7 +6,7 @@ export const items = [
     category: "food",
     image: "Image/enjera.webp",
     remaining: 57,
-    remainintTime: "3d 4hr",
+    remainintTime: "3d 4hr 3m",
     distance: 5,
   },
   {
@@ -16,7 +16,7 @@ export const items = [
     category: "cloth",
     image: "Image/shoes.avif",
     remaining: 15,
-    remainintTime: "1d 23hr",
+    remainintTime: "1d 23hr 5m",
     distance: 3,
   },
   {
@@ -26,7 +26,7 @@ export const items = [
     category: "food",
     image: "Image/doro-wat.jpg",
     remaining: 7,
-    remainintTime: "3d 3hr",
+    remainintTime: "3d 3hr 53m",
     distance: 7,
   },
   {
@@ -36,7 +36,7 @@ export const items = [
     category: "food",
     image: "Image/kitfo.webp",
     remaining: 5,
-    remainintTime: "5d 2hr",
+    remainintTime: "5d 2hr 7m",
     distance: 6,
   },
   {
@@ -46,7 +46,7 @@ export const items = [
     category: "food",
     image: "Image/tomato.jpg",
     remaining: 17,
-    remainintTime: "4d 13hr",
+    remainintTime: "4d 13hr 9m",
     distance: 4,
   },
   {
@@ -56,7 +56,7 @@ export const items = [
     category: "food",
     image: "Image/banana.jpg",
     remaining: 50,
-    remainintTime: "1d 3hr",
+    remainintTime: "1d 3hr 6m",
     distance: 5,
   },
 ];

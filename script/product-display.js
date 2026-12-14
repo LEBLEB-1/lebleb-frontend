@@ -30,9 +30,11 @@ export function addToCart(selectedId) {
 }
 function showMessage(selectedId, success) {
   let addedMessage = document.querySelector(`.js-added-message-${selectedId}`);
+
   if (success) {
     addedMessage.innerHTML = "Added";
   } else {
+    addedMessage.classList.add("no-item");
     addedMessage.innerHTML = "No Item Available";
   }
   clearTimeout(addedMessage.timer);
@@ -85,7 +87,7 @@ function render() {
           </div>
         </div>
         <div class="add-container">
-        <div class="added-message js-added-message-${item.id}"> </div>
+        <div id="addedMessage" class="added-message js-added-message-${item.id}"> </div>
         <button class="add-button" data-id ="${item.id}">Add</button> 
         </div>
   </div>

@@ -89,6 +89,9 @@
   color: #16a34a;
   height: 20px;
 }
+.no-item {
+  color: #dc2626;
+}
 .add-button {
   width: 150px;
   color: white;

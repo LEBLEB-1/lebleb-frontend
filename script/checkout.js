@@ -9,8 +9,13 @@ function render() {
   const totalBeforeTax = Number(calculateTotals().totalPrice);
 
   const tax = Number(totalBeforeTax) / 10;
-  document.querySelector(".js-checkout-review").innerHTML = `
-    <div class="checkout-review-detail">
+  const cHTML = document.querySelector(".js-checkout-review");
+  if (cart.length <= 0) {
+    cHTML.innerHTML = "Please Select Item";
+    cHTML.classList.remove("checkout-review");
+  } else {
+    cHTML.innerHTML = `
+    <div class="checkout-review-detail" id ="checkoutId">
           <div>Total Item</div>
           <div>${calculateTotals().totalQuantity}</div>
           <div>Total Befor Tax</div>
@@ -22,6 +27,7 @@ function render() {
         </div>
         <button class="pay-button">Pay</button>
   `;
+  }
 
   let cartHtml = "";
   const checkoutGrid = document.querySelector(".js-checkout-grid");
@@ -54,7 +60,7 @@ function render() {
         </div>
   `;
   });
-  checkoutGrid.innerHTML = cartHtml || "Please Select Items";
+  checkoutGrid.innerHTML = cartHtml;
 
   document.querySelectorAll(".js-delete").forEach((deleteBtn) => {
     deleteBtn.addEventListener("click", () => {
