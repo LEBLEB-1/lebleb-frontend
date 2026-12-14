@@ -4,19 +4,16 @@ import {
   matchingItemFinder,
   calculateTotals,
   saveToCart,
+  remainingItem,
 } from "./items.js";
 let productContainer = document.querySelector(".js-product-grid");
 
-function remainingItem(productId) {
-  const it = matchingItemFinder(productId);
-  if (!it) return 0;
-  let cItem = cart.find((crt) => crt.id === productId);
-  if (!cItem) return it.remaining;
-  return it.remaining - cItem.quantity;
-}
-
-function addToCart(selectedId) {
-  if (remainingItem(selectedId) <= 0) return;
+export function addToCart(selectedId) {
+  if (remainingItem(selectedId) <= 0) {
+    showMessage(selectedId, false);
+    return 0;
+  }
+  showMessage(selectedId, true);
   const matchingItem = matchingItemFinder(selectedId);
   let exist = cart.find((itm) => itm.id === matchingItem.id);
   if (exist) {
@@ -31,6 +28,25 @@ function addToCart(selectedId) {
     saveToCart();
   }
 }
+function showMessage(selectedId, success) {
+  let addedMessage = document.querySelector(`.js-added-message-${selectedId}`);
+  if (success) {
+    addedMessage.innerHTML = "Added";
+  } else {
+    addedMessage.innerHTML = "No Item Available";
+  }
+  clearTimeout(addedMessage.timer);
+  addedMessage.timer = setTimeout(() => {
+    addedMessage.innerHTML = "";
+  }, 1000);
+}
+function cardUpdate(selectedId) {
+  document.querySelector(".js-cart-quantity").innerHTML =
+    calculateTotals().totalQuantity || 0;
+
+  document.querySelector(`.js-remaining-${selectedId}`).innerHTML =
+    remainingItem(selectedId) || 0;
+}
 
 function render() {
   const leblebLogo = document.querySelector(".js-lebleb-logo");
@@ -41,6 +57,7 @@ function render() {
   });
   document.querySelector(".js-cart-quantity").innerHTML =
     calculateTotals().totalQuantity || 0;
+
   let productHTML = "";
   items.forEach((item) => {
     productHTML += `
@@ -63,13 +80,13 @@ function render() {
               <div class="value">${item.distance}km</div>
 
               <div class="type">Remaining:</div>
-              <div class="value">${remainingItem(item.id)}</div>
+              <div class="value js-remaining-${item.id}">${remainingItem(item.id)}</div>
             </div>
           </div>
         </div>
         <div class="add-container">
-        <div class="added-message"></div>
-        <button class="add-button" data-id =${item.id}>Add</button> 
+        <div class="added-message js-added-message-${item.id}"> </div>
+        <button class="add-button" data-id ="${item.id}">Add</button> 
         </div>
   </div>
   `;
@@ -80,7 +97,7 @@ function render() {
     button.addEventListener("click", () => {
       const selectedId = button.dataset.id;
       addToCart(selectedId);
-      render();
+      cardUpdate(selectedId);
     });
   });
 }

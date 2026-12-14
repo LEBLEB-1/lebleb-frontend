@@ -14,7 +14,7 @@
   max-width: 350px;
   min-width: 240px;
   background-color: rgb(231, 231, 231);
-  height: 100%;
+  height: 550px;
   align-items: center;
   margin-left: auto;
   margin-right: auto;
@@ -76,17 +76,18 @@
 }
 .product-detail .value {
   font-size: 20px;
-  color: #2ecc71;
 }
 .add-container {
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  row-gap: 15px;
 }
 .added-message {
   font-weight: bold;
-  color: #1e2b4d;
+  color: #16a34a;
+  height: 20px;
 }
 .add-button {
   width: 150px;
@@ -97,7 +98,6 @@
   border-radius: 8px;
   font-size: 16px;
   cursor: pointer;
-  margin-top: 30px;
 }
 .add-button:hover {
   background-color: rgb(135, 37, 37);

@@ -1,9 +1,14 @@
-import { cart, matchingItemFinder, calculateTotals } from "./items.js";
+import {
+  cart,
+  matchingItemFinder,
+  calculateTotals,
+  saveToCart,
+} from "./items.js";
+
 function render() {
   const totalBeforeTax = Number(calculateTotals().totalPrice);
 
   const tax = Number(totalBeforeTax) / 10;
-
   document.querySelector(".js-checkout-review").innerHTML = `
     <div class="checkout-review-detail">
           <div>Total Item</div>
@@ -42,13 +47,24 @@ function render() {
               </div>
             </div>
             <div class="update-delete-container">
-              <div class="update">update</div>
-              <div class="delete">delete</div>
+              <div class="update js-update">update</div>
+              <div class="delete js-delete" data-id="${item.id}">delete</div>
             </div>
           </div>
         </div>
   `;
   });
-  checkoutGrid.innerHTML = cartHtml || "Plese Select Items";
+  checkoutGrid.innerHTML = cartHtml || "Please Select Items";
+
+  document.querySelectorAll(".js-delete").forEach((deleteBtn) => {
+    deleteBtn.addEventListener("click", () => {
+      const index = cart.findIndex(
+        (element) => element.id === deleteBtn.dataset.id,
+      );
+      cart.splice(index, 1);
+      saveToCart();
+      render();
+    });
+  });
 }
 render();

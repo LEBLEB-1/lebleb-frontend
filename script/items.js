@@ -79,3 +79,11 @@ export function matchingItemFinder(selectedId) {
 export function saveToCart() {
   localStorage.setItem("cart", JSON.stringify(cart));
 }
+
+export function remainingItem(productId) {
+  const it = matchingItemFinder(productId);
+  if (!it) return 0;
+  let cItem = cart.find((crt) => crt.id === productId);
+  if (!cItem) return it.remaining;
+  return it.remaining - cItem.quantity;
+}
