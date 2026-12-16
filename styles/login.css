@@ -80,6 +80,7 @@ body {
 .forget-password {
   color: rgb(255, 221, 0);
   cursor: pointer;
+  text-decoration: none;
 }
 .create-account:hover,
 .forget-password:hover {

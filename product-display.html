@@ -7,7 +7,7 @@
   </head>
 
   <body>
-    <div class="header">
+    <header class="header">
       <div class="left-header">
         <img class="lebleb-logo js-lebleb-logo" src="Icons/lebleb-logo.svg" />
       </div>
@@ -18,10 +18,25 @@
         </button>
       </div>
       <div class="right-header">
+        <div class="profile-option" id="profileOption">
+          <h2 class="profile-header">Profile</h2>
+          <div>
+            <a href="login.html" class="login-anchor"
+              ><p>Log in</p>
+              <span>></span>
+            </a>
+          </div>
+          <div>
+            <a href="create-account.html" class="signin-anchor"
+              ><p>Sign in</p>
+              <span>></span>
+            </a>
+          </div>
+        </div>
         <a href="checkout.html">
           <div class="cart-container">
             <img class="cart-icon" src="Icons/cart-icon.png" />
-            <div class="cart-quantity js-cart-quantity">5</div>
+            <div class="cart-quantity js-cart-quantity"></div>
           </div>
         </a>
         <button class="profile-button">
@@ -32,9 +47,9 @@
           />
         </button>
       </div>
-    </div>
+    </header>
 
-    <div class="product-grid js-product-grid"></div>
+    <main class="product-grid js-product-grid"></main>
     <script type="module" src="script/product-display.js"></script>
   </body>
 </html>

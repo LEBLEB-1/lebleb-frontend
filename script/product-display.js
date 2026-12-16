@@ -6,8 +6,12 @@ import {
   saveToCart,
   remainingItem,
 } from "./items.js";
-let productContainer = document.querySelector(".js-product-grid");
-
+const productContainer = document.querySelector(".js-product-grid");
+const profielButton = document.querySelector(".profile-button");
+profielButton.addEventListener("click", () => {
+  const proOption = document.getElementById("profileOption");
+  proOption.classList.toggle("profile-option-visible");
+});
 export function addToCart(selectedId) {
   if (remainingItem(selectedId) <= 0) {
     showMessage(selectedId, false);
@@ -15,7 +19,7 @@ export function addToCart(selectedId) {
   }
   showMessage(selectedId, true);
   const matchingItem = matchingItemFinder(selectedId);
-  let exist = cart.find((itm) => itm.id === matchingItem.id);
+  const exist = cart.find((itm) => itm.id === matchingItem.id);
   if (exist) {
     exist.quantity++;
     saveToCart();
