@@ -24,7 +24,7 @@ export const items = [
     name: "Doro wet",
     price: 2000,
     category: "food",
-    image: "Image/Doro-Wat.jpg",
+    image: "Image/doro-wat.jpg",
     remaining: 7,
     remainintTime: "3d 3hr 53m",
     distance: 7,
